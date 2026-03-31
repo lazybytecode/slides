@@ -19,11 +19,6 @@ Simples e moderno
 - GitHub
 - Slides Web
 
-<!--Notes-->
-Fale sobre isso com calma
-Explique o gráfico
-<!--/Notes-->
-
 <!--/Slide-->
 
 <!--Slide-->
